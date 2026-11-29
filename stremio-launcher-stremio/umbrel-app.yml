@@ -23,4 +23,4 @@ defaultPassword: ""
 releaseNotes: >-
   Initial launcher for an existing Stremio Web server.
 torOnly: false
-submitter: Local Umbrel owner
+submission: https://github.com/bluemonstersullivan/umbrel-stremio-launcher
