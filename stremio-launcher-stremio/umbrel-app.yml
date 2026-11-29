@@ -13,7 +13,7 @@ website: https://www.stremio.com/
 dependencies: []
 repo: https://github.com/Stremio/stremio-web
 support: https://github.com/Stremio/stremio-bugs/issues
-port: 48192
+port: 10471
 icon: https://raw.githubusercontent.com/Stremio/stremio-web/development/assets/images/icon_512x512.png
 gallery:
   - https://raw.githubusercontent.com/Stremio/stremio-web/development/assets/screenshots/board_wide.webp
