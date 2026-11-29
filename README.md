@@ -16,4 +16,3 @@ Umbrel exposes the launcher on port `48192` and proxies it to Stremio on port
 `8080`. If the Stremio host address changes, update `APP_HOST` in
 `stremio-launcher-stremio/docker-compose.yml`, commit the change, refresh the
 Community App Store, and update or reinstall the launcher.
-submission: https://github.com/bluemonstersullivan/umbrel-stremio-launcher
