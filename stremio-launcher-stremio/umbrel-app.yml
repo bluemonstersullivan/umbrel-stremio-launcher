@@ -1,0 +1,26 @@
+manifestVersion: 1.1
+id: stremio-launcher-stremio
+category: media
+name: Stremio
+version: "1.0.0"
+tagline: Open your existing Stremio Web server
+description: >-
+  Adds a Stremio icon to the Umbrel dashboard and routes it to the existing
+  Stremio Web server running at 192.168.4.112:8080. This launcher does not
+  install or modify Stremio and does not create a second Stremio server.
+developer: Stremio
+website: https://www.stremio.com/
+dependencies: []
+repo: https://github.com/Stremio/stremio-web
+support: https://github.com/Stremio/stremio-bugs/issues
+port: 48192
+icon: https://raw.githubusercontent.com/Stremio/stremio-web/development/assets/images/icon_512x512.png
+gallery:
+  - https://raw.githubusercontent.com/Stremio/stremio-web/development/assets/screenshots/board_wide.webp
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Initial launcher for an existing Stremio Web server.
+torOnly: false
+submitter: Local Umbrel owner
